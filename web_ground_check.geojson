@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "bulan": "2026-12",
+        "zona": "PKM_restorasi",
+        "jenis_alert": "DEGRADASI",
+        "estimasi_ha": 0.0893409729003906,
+        "gmaps_query": "-2.065533,102.668524"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.6685238649577,
+          -2.0655333773602744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "bulan": "2026-12",
+        "zona": "aoi_buffer_5k",
+        "jenis_alert": "DEGRADASI",
+        "estimasi_ha": 0.0893414611816406,
+        "gmaps_query": "-2.056652,102.642009"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.64200877738745,
+          -2.056651633180404
+        ]
+      }
+    }
+  ]
+}
